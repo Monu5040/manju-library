@@ -86,7 +86,7 @@ services:
   certbot:
     # Pinned (a moving "latest" could jump versions inside the container that holds the TLS
     # keys); Dependabot proposes updates.
-    image: certbot/certbot:v5.10.0@sha256:c5698da859429ccee0fcc299a8000368198222d1f9e789ab6e388b491e8ce06d
+    image: certbot/certbot:v5.12.1@sha256:413b8d8eecba42541b89c2e0fa9bcc858ac110447371a7f4fd79b789283344dc
     volumes:
       - letsencrypt:/etc/letsencrypt
       - certbot-www:/var/www/certbot
